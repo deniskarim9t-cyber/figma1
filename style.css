@@ -1,0 +1,146 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+
+body {
+    background-color: #f5f5f5;
+    font-family: "Roboto", sans-serif;
+}
+
+.container {
+    width: 100%;
+    max-width: 1320px;
+    margin-inline: auto;
+} 
+
+/* header */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.menu {
+    display: flex;
+    gap: 24px;
+}
+
+.btn1 {
+    padding: 6px 32px;
+    border: 1px solid #fff;
+    background-color: black;
+    border-radius: 20px;
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 600;
+    color: #F9F9F9;
+}
+
+/* main1__section */
+
+.main1__title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+
+.main1__text {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+
+}
+
+.section1__h1 {
+    max-width: 560px;
+    font-size: 70px;
+}
+
+.section1__btns {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.section1__btn {
+    padding: 8px 32px;
+    border: 1px solid #fff;
+    background-color: #FFAE33;
+    border-radius: 15px;
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 600;
+    color: black;
+}
+
+
+.section1__p {
+    max-width: 560px;
+}
+
+.section1__img {
+    max-width: 700;
+    max-height: 672;
+}
+
+/* section2 */
+
+.section2__title {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.section2__text {
+    padding-block: 18px;
+    color: #999795;
+}
+
+
+/* section3 */
+
+.section3__title {
+     display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.section3__text {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+/* section4 */
+
+.main4__section {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.section4__p {
+    max-width: 900px;
+}
+
+.section4__btns a {
+    border: 1px solid ;
+    border-radius: 2px;
+    padding: 5px;
+    text-align: center;
+    
+}
